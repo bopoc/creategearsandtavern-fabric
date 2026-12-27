@@ -1,0 +1,23 @@
+{
+  "required": true,
+  "minVersion": "0.8",
+  "package": "com.yision.creategearsandtavern.mixin",
+  "compatibilityLevel": "JAVA_25",
+  "mixins": [
+    "CGTBootstrapMixin",
+    "CGTFluidStackNameMixin",
+    "kaleidoscope.BarrelBlockMixin",
+    "kaleidoscope.BarrelBlockEntityAccessor",
+    "kaleidoscope.BarrelBlockEntityMixin",
+    "kaleidoscope.BarCabinetBlockBehaviourMixin",
+    "kaleidoscope.BarCabinetBlockMixin"
+  ],
+  "client": [
+    "client.CGTJeiMixingCategoryMixin",
+    "kaleidoscope.client.BarrelBlockEntityRenderMixin",
+    "kaleidoscope.client.BarrelBlockEntityRenderStateMixin"
+  ],
+  "injectors": {
+    "defaultRequire": 1
+  }
+}

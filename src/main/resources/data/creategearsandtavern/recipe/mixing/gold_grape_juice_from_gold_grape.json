@@ -1,0 +1,19 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    "kaleidoscope_tavern:gold_grape",
+    "kaleidoscope_tavern:gold_grape",
+    "kaleidoscope_tavern:gold_grape",
+    "kaleidoscope_tavern:gold_grape",
+    "kaleidoscope_tavern:gold_grape",
+    "kaleidoscope_tavern:gold_grape",
+    "kaleidoscope_tavern:gold_grape",
+    "kaleidoscope_tavern:gold_grape"
+  ],
+  "fluid_results": [
+    {
+      "id": "kaleidoscope_tavern:gold_grape_juice",
+      "amount": 81000
+    }
+  ]
+}

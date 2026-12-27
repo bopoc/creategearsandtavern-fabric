@@ -1,0 +1,10 @@
+{
+  "type": "creategearsandtavern:shaker_mixing",
+  "ingredients": [
+    {
+      "fabric:type": "creategearsandtavern:ready_shaker"
+    }
+  ],
+  "results": [],
+  "processing_time": 614
+}

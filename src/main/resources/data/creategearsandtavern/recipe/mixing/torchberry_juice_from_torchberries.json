@@ -1,0 +1,28 @@
+{
+  "fabric:load_conditions": [
+    {
+      "condition": "fabric:all_mods_loaded",
+      "values": [
+        "twilightforest",
+        "kaleidoscope_twilight"
+      ]
+    }
+  ],
+  "type": "create:mixing",
+  "ingredients": [
+    "twilightforest:torchberries",
+    "twilightforest:torchberries",
+    "twilightforest:torchberries",
+    "twilightforest:torchberries",
+    "twilightforest:torchberries",
+    "twilightforest:torchberries",
+    "twilightforest:torchberries",
+    "twilightforest:torchberries"
+  ],
+  "fluid_results": [
+    {
+      "id": "kaleidoscope_twilight:torchberry_juice",
+      "amount": 81000
+    }
+  ]
+}
